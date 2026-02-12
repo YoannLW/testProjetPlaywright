@@ -1,0 +1,173 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - img [ref=e6] [cursor=pointer]
+  - generic [ref=e7]:
+    - banner [ref=e8]:
+      - link [ref=e9] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e10]
+    - generic [ref=e13]:
+      - generic [ref=e16]:
+        - generic [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]:
+            - img [ref=e22]
+            - text: Elements
+          - img [ref=e27]
+        - generic [ref=e31]:
+          - generic [ref=e33] [cursor=pointer]:
+            - generic [ref=e34]:
+              - img [ref=e36]
+              - text: Forms
+            - img [ref=e42]
+          - list [ref=e47]:
+            - listitem [ref=e48] [cursor=pointer]:
+              - img [ref=e49]
+              - generic [ref=e51]: Practice Form
+        - generic [ref=e54] [cursor=pointer]:
+          - generic [ref=e55]:
+            - img [ref=e57]
+            - text: Alerts, Frame & Windows
+          - img [ref=e62]
+        - generic [ref=e68] [cursor=pointer]:
+          - generic [ref=e69]:
+            - img [ref=e71]
+            - text: Widgets
+          - img [ref=e76]
+        - generic [ref=e82] [cursor=pointer]:
+          - generic [ref=e83]:
+            - img [ref=e85]
+            - text: Interactions
+          - img [ref=e90]
+        - generic [ref=e96] [cursor=pointer]:
+          - generic [ref=e97]:
+            - img [ref=e99]
+            - text: Book Store Application
+          - img [ref=e104]
+      - generic [ref=e109]:
+        - heading [level=1] [ref=e110]: Practice Form
+        - heading [level=5] [ref=e111]: Student Registration Form
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - generic [ref=e115]: Name
+            - textbox [ref=e117]:
+              - /placeholder: First Name
+              - text: Antonin
+            - textbox [ref=e120]:
+              - /placeholder: Last Name
+              - text: Telle
+          - generic [ref=e121]:
+            - generic [ref=e123]: Email
+            - textbox [ref=e125]:
+              - /placeholder: name@example.com
+              - text: antonin.telle@example.com
+          - generic [ref=e126]:
+            - generic [ref=e127]: Gender
+            - generic [ref=e128]:
+              - generic [ref=e129]:
+                - radio [checked] [ref=e130]
+                - generic [ref=e131]: Male
+              - generic [ref=e132]:
+                - radio [ref=e133]
+                - generic [ref=e134]: Female
+              - generic [ref=e135]:
+                - radio [ref=e136]
+                - generic [ref=e137]: Other
+          - generic [ref=e138]:
+            - generic [ref=e140]: Mobile(10 Digits)
+            - textbox [ref=e142]:
+              - /placeholder: Mobile Number
+              - text: "0606060606"
+          - generic [ref=e143]:
+            - generic [ref=e145]: Date of Birth
+            - textbox [ref=e149]: 12 Feb 2026
+          - generic [ref=e150]:
+            - generic [ref=e152]: Subjects
+            - textbox [ref=e159]
+          - generic [ref=e162]:
+            - generic [ref=e164]: Hobbies
+            - generic [ref=e165]:
+              - generic [ref=e166]:
+                - checkbox [ref=e167]
+                - generic [ref=e168]: Sports
+              - generic [ref=e169]:
+                - checkbox [ref=e170]
+                - generic [ref=e171]: Reading
+              - generic [ref=e172]:
+                - checkbox [ref=e173]
+                - generic [ref=e174]: Music
+          - generic [ref=e175]:
+            - generic [ref=e177]: Picture
+            - generic [ref=e179]:
+              - generic [ref=e180]: Select picture
+              - button [ref=e181]
+          - generic [ref=e182]:
+            - generic [ref=e184]: Current Address
+            - textbox [ref=e186]:
+              - /placeholder: Current Address
+              - text: Chez moi c'est la rue
+          - generic [ref=e187]:
+            - generic [ref=e189]: State and City
+            - generic [ref=e192]:
+              - generic [ref=e193]:
+                - generic [ref=e194]: Select State
+                - textbox [ref=e197]
+              - img [ref=e201]
+            - generic [ref=e203]:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic: Select City
+                    - generic:
+                      - generic:
+                        - textbox [disabled]
+                  - generic:
+                    - generic:
+                      - img
+          - button [ref=e206] [cursor=pointer]: Submit
+      - img [ref=e214] [cursor=pointer]
+    - contentinfo [ref=e215]:
+      - generic [ref=e216]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+  - dialog "Thanks for submitting the form" [active] [ref=e218]:
+    - document:
+      - generic [ref=e219]:
+        - generic [ref=e221]: Thanks for submitting the form
+        - table [ref=e224]:
+          - rowgroup [ref=e225]:
+            - row "Label Values" [ref=e226]:
+              - columnheader "Label" [ref=e227]
+              - columnheader "Values" [ref=e228]
+          - rowgroup [ref=e229]:
+            - row "Student Name Antonin Telle" [ref=e230]:
+              - cell "Student Name" [ref=e231]
+              - cell "Antonin Telle" [ref=e232]
+            - row "Student Email antonin.telle@example.com" [ref=e233]:
+              - cell "Student Email" [ref=e234]
+              - cell "antonin.telle@example.com" [ref=e235]
+            - row "Gender Male" [ref=e236]:
+              - cell "Gender" [ref=e237]
+              - cell "Male" [ref=e238]
+            - row "Mobile 0606060606" [ref=e239]:
+              - cell "Mobile" [ref=e240]
+              - cell "0606060606" [ref=e241]
+            - row "Date of Birth 12 February,2026" [ref=e242]:
+              - cell "Date of Birth" [ref=e243]
+              - cell "12 February,2026" [ref=e244]
+            - row "Subjects" [ref=e245]:
+              - cell "Subjects" [ref=e246]
+              - cell [ref=e247]
+            - row "Hobbies" [ref=e248]:
+              - cell "Hobbies" [ref=e249]
+              - cell [ref=e250]
+            - row "Picture" [ref=e251]:
+              - cell "Picture" [ref=e252]
+              - cell [ref=e253]
+            - row "Address" [ref=e254]:
+              - cell "Address" [ref=e255]
+              - cell [ref=e256]
+            - row "State and City" [ref=e257]:
+              - cell "State and City" [ref=e258]
+              - cell [ref=e259]
+        - button "Close" [ref=e261] [cursor=pointer]
+```

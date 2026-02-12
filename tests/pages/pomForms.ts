@@ -1,4 +1,4 @@
-import {Locator, Page} from "@playwright/test";
+import { Locator, Page, expect } from "@playwright/test";
 
 export class PomForms {
     firstNameInput: Locator;
@@ -23,7 +23,7 @@ export class PomForms {
         this.hobbiesCheckbox = page.locator('label').filter({ hasText: 'Sports' });
         this.pictureUpload = page.locator('#uploadPicture');
         this.currentAddressInput = page.locator('#currentAddress');
-        this.submitButton = page.getByRole('button', { name: 'Submit' });
+        this.submitButton = page.locator('#submit');
         this.modalContent = page.locator('.modal-content');
     }
 
@@ -37,10 +37,11 @@ export class PomForms {
         await this.subjectsInput.press('Enter');
         //await this.hobbiesCheckbox.click();
         //await this.pictureUpload.setInputFiles('C:\\Users\\anton\\Downloads\\Galdric.png');
-        await this.currentAddressInput.fill('Chez moi c\'est la rue');
+        await this.currentAddressInput.fill("Chez moi c'est la rue");
 
+        await expect(this.submitButton).toBeVisible();
         await this.submitButton.scrollIntoViewIfNeeded();
-        await this.submitButton.click();
+        await this.submitButton.click({ force: true });
     }
 
 }

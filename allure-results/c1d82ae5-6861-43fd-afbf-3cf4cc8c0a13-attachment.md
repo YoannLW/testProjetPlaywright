@@ -1,0 +1,139 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - img "adplus-dvertising" [ref=e6] [cursor=pointer]
+  - generic [ref=e7]:
+    - banner [ref=e8]:
+      - link [ref=e9] [cursor=pointer]:
+        - /url: https://demoqa.com
+        - img [ref=e10]
+    - generic [ref=e13]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e19] [cursor=pointer]:
+            - generic [ref=e20]:
+              - img [ref=e22]
+              - text: Elements
+            - img [ref=e27]
+          - list [ref=e32]:
+            - listitem [ref=e33] [cursor=pointer]:
+              - img [ref=e34]
+              - generic [ref=e36]: Text Box
+            - listitem [ref=e37] [cursor=pointer]:
+              - img [ref=e38]
+              - generic [ref=e40]: Check Box
+            - listitem [ref=e41] [cursor=pointer]:
+              - img [ref=e42]
+              - generic [ref=e44]: Radio Button
+            - listitem [ref=e45] [cursor=pointer]:
+              - img [ref=e46]
+              - generic [ref=e48]: Web Tables
+            - listitem [ref=e49] [cursor=pointer]:
+              - img [ref=e50]
+              - generic [ref=e52]: Buttons
+            - listitem [ref=e53] [cursor=pointer]:
+              - img [ref=e54]
+              - generic [ref=e56]: Links
+            - listitem [ref=e57] [cursor=pointer]:
+              - img [ref=e58]
+              - generic [ref=e60]: Broken Links - Images
+            - listitem [ref=e61] [cursor=pointer]:
+              - img [ref=e62]
+              - generic [ref=e64]: Upload and Download
+            - listitem [ref=e65] [cursor=pointer]:
+              - img [ref=e66]
+              - generic [ref=e68]: Dynamic Properties
+        - generic [ref=e71] [cursor=pointer]:
+          - generic [ref=e72]:
+            - img [ref=e74]
+            - text: Forms
+          - img [ref=e80]
+        - generic [ref=e86] [cursor=pointer]:
+          - generic [ref=e87]:
+            - img [ref=e89]
+            - text: Alerts, Frame & Windows
+          - img [ref=e94]
+        - generic [ref=e100] [cursor=pointer]:
+          - generic [ref=e101]:
+            - img [ref=e103]
+            - text: Widgets
+          - img [ref=e108]
+        - generic [ref=e114] [cursor=pointer]:
+          - generic [ref=e115]:
+            - img [ref=e117]
+            - text: Interactions
+          - img [ref=e122]
+        - generic [ref=e128] [cursor=pointer]:
+          - generic [ref=e129]:
+            - img [ref=e131]
+            - text: Book Store Application
+          - img [ref=e136]
+      - generic [ref=e140]:
+        - iframe [active] [ref=e143]:
+          - generic [ref=f8e1]:
+            - generic [ref=f8e3]:
+              - generic [ref=f8e4]:
+                - link [active] [ref=f8e5] [cursor=pointer]:
+                  - /url: https://adclick.g.doubleclick.net/aclk?sa=l&ai=CUjAhgR6NacCaOLbZhcIPyqz02QzIh5ejhQGBsa2AnRShpvjz0B0QASDG-9Z5YPvhhYOcCqAB-cu5igPIAQngAgCoAwHIAwqqBIgCT9CZY8qm_nF6q6JiGxymYVF1h0HeMoJ527V7NUW19comHkTnQvlGtTv_ovTRpa_4FINBo7mTyepWTjCWfMqLRhsPmRPS6qlYbOO5qaU5E0kwtCQEQZoR9l7RCjXf6AlQHnZKxjFJ4igqR8T61s0VM_lGlb6b-XJzcd3NyHJ02LPQUMIUNrBi4MVwSl80eEeD1wWqGDN_KEfjrFCUEUBvhgq1iXptDMtYvUpBGIM75rfNJYAk8umfBOchrxEemqQL3Lk00sGxfZ2iPhydOo0q-UTMxgUk95Ki8rqfq6q1ajj89DmJXoF3DbqAuUpVqtx1-O2sOfDsgsvxDz2jQgvMEVll6_nmhtj3wASuuJ6AmATgBAGIBbGei9U0oAYugAfvs8Z1qAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcA0ggwCJHhgFAQARidATIIq4uAgKCAgAo6DACAgICAgJSu4AOoA0i9_cE6WKnj8PXY0pID8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQnhE2MMjXH5HIAKA5gLAcgLAYAMAaoNAkZSyA0B4g0TCJGP8fXY0pIDFbZsQQIdShY9y-oNEwi0uPH12NKSAxW2bEECHUoWPcvwDQKIDv___________wG4E-QD2BMM0BUByhYCCgD4FgGAFwGyFw4YASoKNjE2ODU3NjUwNboXAjgBqhgXCQAAAADQ8QFBEgo2MTY4NTc2NTA1GAGyGAkSAt5oGC4iAQDQGAHoGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIgN-H9tjSkgMVtmxBAh1KFj3LEAEYASAAEgKkUvD_BwE&num=1&sig=AOD64_3xqQYX_1cMOe0gMj36CWhxq5RltQ&client=ca-pub-4573231550355221&rf=4&nb=9&adurl=https://manualslibrary.co/rd2/%3Fid%3D65899PWdvb2dsZS1kaXNwbGF5%26c%3DML_Firefox_XPI_FR_Display_Brands%26cid%3D767058582893%26kw%3D%26target%3Drunofnetwork%253A%253A100%26source%3Dgoogle-d%26placement%3D143881903150_demoqa.com%26targetid%3D%26gcmpid%3D(campaignid)%26gad_source%3D5%26gad_campaignid%3D14137085745%26gclid%3DEAIaIQobChMIgN-H9tjSkgMVtmxBAh1KFj3LEAEYASAAEgKkUvD_BwE
+                  - img [ref=f8e6]
+                - link "Télécharger Maintenant" [ref=f8e9] [cursor=pointer]:
+                  - /url: https://adclick.g.doubleclick.net/aclk?sa=l&ai=CUjAhgR6NacCaOLbZhcIPyqz02QzIh5ejhQGBsa2AnRShpvjz0B0QASDG-9Z5YPvhhYOcCqAB-cu5igPIAQngAgCoAwHIAwqqBIgCT9CZY8qm_nF6q6JiGxymYVF1h0HeMoJ527V7NUW19comHkTnQvlGtTv_ovTRpa_4FINBo7mTyepWTjCWfMqLRhsPmRPS6qlYbOO5qaU5E0kwtCQEQZoR9l7RCjXf6AlQHnZKxjFJ4igqR8T61s0VM_lGlb6b-XJzcd3NyHJ02LPQUMIUNrBi4MVwSl80eEeD1wWqGDN_KEfjrFCUEUBvhgq1iXptDMtYvUpBGIM75rfNJYAk8umfBOchrxEemqQL3Lk00sGxfZ2iPhydOo0q-UTMxgUk95Ki8rqfq6q1ajj89DmJXoF3DbqAuUpVqtx1-O2sOfDsgsvxDz2jQgvMEVll6_nmhtj3wASuuJ6AmATgBAGIBbGei9U0oAYugAfvs8Z1qAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcA0ggwCJHhgFAQARidATIIq4uAgKCAgAo6DACAgICAgJSu4AOoA0i9_cE6WKnj8PXY0pID8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQnhE2MMjXH5HIAKA5gLAcgLAYAMAaoNAkZSyA0B4g0TCJGP8fXY0pIDFbZsQQIdShY9y-oNEwi0uPH12NKSAxW2bEECHUoWPcvwDQKIDv___________wG4E-QD2BMM0BUByhYCCgD4FgGAFwGyFw4YASoKNjE2ODU3NjUwNboXAjgBqhgXCQAAAADQ8QFBEgo2MTY4NTc2NTA1GAGyGAkSAt5oGC4iAQDQGAHoGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIgN-H9tjSkgMVtmxBAh1KFj3LEAEYASAAEgKkUvD_BwE&num=1&sig=AOD64_3xqQYX_1cMOe0gMj36CWhxq5RltQ&client=ca-pub-4573231550355221&rf=4&nb=0&adurl=https://manualslibrary.co/rd2/%3Fid%3D65899PWdvb2dsZS1kaXNwbGF5%26c%3DML_Firefox_XPI_FR_Display_Brands%26cid%3D767058582893%26kw%3D%26target%3Drunofnetwork%253A%253A100%26source%3Dgoogle-d%26placement%3D143881903150_demoqa.com%26targetid%3D%26gcmpid%3D(campaignid)%26gad_source%3D5%26gad_campaignid%3D14137085745%26gclid%3DEAIaIQobChMIgN-H9tjSkgMVtmxBAh1KFj3LEAEYASAAEgKkUvD_BwE
+              - generic [ref=f8e10]:
+                - link [ref=f8e11] [cursor=pointer]:
+                  - /url: https://adclick.g.doubleclick.net/aclk?sa=l&ai=CUjAhgR6NacCaOLbZhcIPyqz02QzIh5ejhQGBsa2AnRShpvjz0B0QASDG-9Z5YPvhhYOcCqAB-cu5igPIAQngAgCoAwHIAwqqBIgCT9CZY8qm_nF6q6JiGxymYVF1h0HeMoJ527V7NUW19comHkTnQvlGtTv_ovTRpa_4FINBo7mTyepWTjCWfMqLRhsPmRPS6qlYbOO5qaU5E0kwtCQEQZoR9l7RCjXf6AlQHnZKxjFJ4igqR8T61s0VM_lGlb6b-XJzcd3NyHJ02LPQUMIUNrBi4MVwSl80eEeD1wWqGDN_KEfjrFCUEUBvhgq1iXptDMtYvUpBGIM75rfNJYAk8umfBOchrxEemqQL3Lk00sGxfZ2iPhydOo0q-UTMxgUk95Ki8rqfq6q1ajj89DmJXoF3DbqAuUpVqtx1-O2sOfDsgsvxDz2jQgvMEVll6_nmhtj3wASuuJ6AmATgBAGIBbGei9U0oAYugAfvs8Z1qAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcA0ggwCJHhgFAQARidATIIq4uAgKCAgAo6DACAgICAgJSu4AOoA0i9_cE6WKnj8PXY0pID8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQnhE2MMjXH5HIAKA5gLAcgLAYAMAaoNAkZSyA0B4g0TCJGP8fXY0pIDFbZsQQIdShY9y-oNEwi0uPH12NKSAxW2bEECHUoWPcvwDQKIDv___________wG4E-QD2BMM0BUByhYCCgD4FgGAFwGyFw4YASoKNjE2ODU3NjUwNboXAjgBqhgXCQAAAADQ8QFBEgo2MTY4NTc2NTA1GAGyGAkSAt5oGC4iAQDQGAHoGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIgN-H9tjSkgMVtmxBAh1KFj3LEAEYASAAEgKkUvD_BwE&num=1&sig=AOD64_3xqQYX_1cMOe0gMj36CWhxq5RltQ&client=ca-pub-4573231550355221&rf=4&nb=19&adurl=https://manualslibrary.co/rd2/%3Fid%3D65899PWdvb2dsZS1kaXNwbGF5%26c%3DML_Firefox_XPI_FR_Display_Brands%26cid%3D767058582893%26kw%3D%26target%3Drunofnetwork%253A%253A100%26source%3Dgoogle-d%26placement%3D143881903150_demoqa.com%26targetid%3D%26gcmpid%3D(campaignid)%26gad_source%3D5%26gad_campaignid%3D14137085745%26gclid%3DEAIaIQobChMIgN-H9tjSkgMVtmxBAh1KFj3LEAEYASAAEgKkUvD_BwE
+                  - img [ref=f8e12]
+                - link "Manuals Library" [ref=f8e14] [cursor=pointer]:
+                  - /url: https://adclick.g.doubleclick.net/aclk?sa=l&ai=CUjAhgR6NacCaOLbZhcIPyqz02QzIh5ejhQGBsa2AnRShpvjz0B0QASDG-9Z5YPvhhYOcCqAB-cu5igPIAQngAgCoAwHIAwqqBIgCT9CZY8qm_nF6q6JiGxymYVF1h0HeMoJ527V7NUW19comHkTnQvlGtTv_ovTRpa_4FINBo7mTyepWTjCWfMqLRhsPmRPS6qlYbOO5qaU5E0kwtCQEQZoR9l7RCjXf6AlQHnZKxjFJ4igqR8T61s0VM_lGlb6b-XJzcd3NyHJ02LPQUMIUNrBi4MVwSl80eEeD1wWqGDN_KEfjrFCUEUBvhgq1iXptDMtYvUpBGIM75rfNJYAk8umfBOchrxEemqQL3Lk00sGxfZ2iPhydOo0q-UTMxgUk95Ki8rqfq6q1ajj89DmJXoF3DbqAuUpVqtx1-O2sOfDsgsvxDz2jQgvMEVll6_nmhtj3wASuuJ6AmATgBAGIBbGei9U0oAYugAfvs8Z1qAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcA0ggwCJHhgFAQARidATIIq4uAgKCAgAo6DACAgICAgJSu4AOoA0i9_cE6WKnj8PXY0pID8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQnhE2MMjXH5HIAKA5gLAcgLAYAMAaoNAkZSyA0B4g0TCJGP8fXY0pIDFbZsQQIdShY9y-oNEwi0uPH12NKSAxW2bEECHUoWPcvwDQKIDv___________wG4E-QD2BMM0BUByhYCCgD4FgGAFwGyFw4YASoKNjE2ODU3NjUwNboXAjgBqhgXCQAAAADQ8QFBEgo2MTY4NTc2NTA1GAGyGAkSAt5oGC4iAQDQGAHoGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIgN-H9tjSkgMVtmxBAh1KFj3LEAEYASAAEgKkUvD_BwE&num=1&sig=AOD64_3xqQYX_1cMOe0gMj36CWhxq5RltQ&client=ca-pub-4573231550355221&rf=4&nb=1&adurl=https://manualslibrary.co/rd2/%3Fid%3D65899PWdvb2dsZS1kaXNwbGF5%26c%3DML_Firefox_XPI_FR_Display_Brands%26cid%3D767058582893%26kw%3D%26target%3Drunofnetwork%253A%253A100%26source%3Dgoogle-d%26placement%3D143881903150_demoqa.com%26targetid%3D%26gcmpid%3D(campaignid)%26gad_source%3D5%26gad_campaignid%3D14137085745%26gclid%3DEAIaIQobChMIgN-H9tjSkgMVtmxBAh1KFj3LEAEYASAAEgKkUvD_BwE
+                - link "Ouvrir" [ref=f8e15] [cursor=pointer]:
+                  - /url: https://adclick.g.doubleclick.net/aclk?sa=l&ai=CUjAhgR6NacCaOLbZhcIPyqz02QzIh5ejhQGBsa2AnRShpvjz0B0QASDG-9Z5YPvhhYOcCqAB-cu5igPIAQngAgCoAwHIAwqqBIgCT9CZY8qm_nF6q6JiGxymYVF1h0HeMoJ527V7NUW19comHkTnQvlGtTv_ovTRpa_4FINBo7mTyepWTjCWfMqLRhsPmRPS6qlYbOO5qaU5E0kwtCQEQZoR9l7RCjXf6AlQHnZKxjFJ4igqR8T61s0VM_lGlb6b-XJzcd3NyHJ02LPQUMIUNrBi4MVwSl80eEeD1wWqGDN_KEfjrFCUEUBvhgq1iXptDMtYvUpBGIM75rfNJYAk8umfBOchrxEemqQL3Lk00sGxfZ2iPhydOo0q-UTMxgUk95Ki8rqfq6q1ajj89DmJXoF3DbqAuUpVqtx1-O2sOfDsgsvxDz2jQgvMEVll6_nmhtj3wASuuJ6AmATgBAGIBbGei9U0oAYugAfvs8Z1qAenzLECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcA0ggwCJHhgFAQARidATIIq4uAgKCAgAo6DACAgICAgJSu4AOoA0i9_cE6WKnj8PXY0pID8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQnhE2MMjXH5HIAKA5gLAcgLAYAMAaoNAkZSyA0B4g0TCJGP8fXY0pIDFbZsQQIdShY9y-oNEwi0uPH12NKSAxW2bEECHUoWPcvwDQKIDv___________wG4E-QD2BMM0BUByhYCCgD4FgGAFwGyFw4YASoKNjE2ODU3NjUwNboXAjgBqhgXCQAAAADQ8QFBEgo2MTY4NTc2NTA1GAGyGAkSAt5oGC4iAQDQGAHoGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMIgN-H9tjSkgMVtmxBAh1KFj3LEAEYASAAEgKkUvD_BwE&num=1&sig=AOD64_3xqQYX_1cMOe0gMj36CWhxq5RltQ&client=ca-pub-4573231550355221&rf=4&nb=8&adurl=https://manualslibrary.co/rd2/%3Fid%3D65899PWdvb2dsZS1kaXNwbGF5%26c%3DML_Firefox_XPI_FR_Display_Brands%26cid%3D767058582893%26kw%3D%26target%3Drunofnetwork%253A%253A100%26source%3Dgoogle-d%26placement%3D143881903150_demoqa.com%26targetid%3D%26gcmpid%3D(campaignid)%26gad_source%3D5%26gad_campaignid%3D14137085745%26gclid%3DEAIaIQobChMIgN-H9tjSkgMVtmxBAh1KFj3LEAEYASAAEgKkUvD_BwE
+                  - generic [ref=f8e17]: Ouvrir
+            - generic [ref=f8e18]:
+              - link [ref=f8e20] [cursor=pointer]:
+                - /url: https://adssettings.google.com/whythisad?source=display&reasons=AWUvr30JYavjfmF0Y2ulHzEyM-jKlyFpQO51-5rWzzyI5VdJWw4lLF8w2mBsUPNkOFtYyyRDO4Xdhdf7zacU3I7JB5nlyq0kAh4hPMC9et2cgFh1g2RPgGavn7pMkFaaW-yBG_iHuw2ugbzEJ882dPdvEuJdA_OFFqa5-o1YX23t1OYuaWP4gCvmufMDCC8xkiOA5kY8XAWLdcHHsAjkTADpVBjygETkxFFwCo0OdajOJyyAEnZy85YYUKzxydRIs9mIELW-_zfTWDxl9Z_l1MHD7FwFsqQS5zhpVDczPFqKeHX9JDjBwK0LmChnD62Sa0UazheMrIbEa7TxyW0lRL2o7fdz_1CcWS9gV3GyOpqKw9Eor7MxM_IMzaBF_E_CBKmqe-wKT_Eab4XSbdJ8CdYUflY-IXBoGQAMOdVKEk73BlQSOMxWKlrccMXZGm-4xdovnSHJFA_g3AVIWHpDonvbkJsngcKr9VzMWzkKSRiZLphmulpyEvR20y3iAgWttKeg4RFkAwhX5qqP_eXQ4ne7X5cfqWESv5lTet3-pcQx1zIowIF5QPjE_HuREtJRZnwvtKqleavgJGZE5zx-hhZOsIKlkxXvv3uhDcuvQ_W4Pwim7DunmD4chiaGFRzeCNG8YZltW9L9_Wxv-_kSPQxwtXDKpcsegpF4SsG4DVKnJjsM4SAziJut5A6uc3S1GeSdZApveIIf-u1gvUPqk-8aznYWQaFpsqQbpMXvlEQoYYwkhTFesGv_rIkaw85dTM5hKjI0ZDFyv0QNa9REojwNh82ttJJdoXjFPjqs5m5DtjQoZbIFKPtm0SJZTdVS4mBWiZMAA0tSaCCBeywN4y8rk-zT205evTeUyFIRwK_hjygbOhEq7BWp9LvRXOY9-F05yRki5cpE9EYmoPjMHUQx5j_6UiJN2pQ0YypngV2YOjzVtUFKHkmlCGwgvJHhpTqE01AKIhnpgjYWS5xHgXvlxefWtVJzF6UppCoikAsAUk4ekn00scDxGfvx8jk9biYcvkQp4zqL9MSiDopsOD00uGzFXV8GO5hKXr2SK8NL79IU1yRma-5Cq9SuuB4sPx1v-kKP_9Aa_djX8ozPtafShnyt94IK4S1MQhe-gudl3KIEwf_5GuahEsEYmMTLaXkez2X1zploLnzaUEYQ1x2WZJfkKuamc_GD-ASVxREBlXK_sFgSR9EwmHzbiwKx4nGepTzhzhAWIQ5OYq-wV4CP_2PqstWfdqlG4zMIHRrkLxSCYQGyiaN-eKxJuXErGqc6mnTWiEq5fmvyHIKeC6lFrtvHTirhlUUZtNRt4QqzzAZLqxA9Ge58cHbr2Q-zf_Ad8lGM3F8DHRqlmKTSu9-ZIUbHckCapENksuj7NMyMBkYwRojZLEnuBQJeKajz-moIuBYFEvkN2VGPdX5jH_8FoaTWZUoD38cXA_ct-2y5Yl4Tbt9qYY_MH5Wln-Fz2HxUEpDC0FSRqRMrwp6O68aUaiPHe7PwHGq0BJ_pPO6X5sKVgAENtQFmDIfGid9rocWiEhPWuDzEtbsccSJKTx3kiP2zN8tm4n1-gjYz522skHnvrRIRcZYn7iUgHtAlPeQGbz3HrXIcmfQwJCw8rRvp0ws729B0u8v5EtpSRm_O6W5pB2DjclQ7t_Rtl9MUdfE_bdI7y0A4WTktWpQZ0ZvK5fmH_DeL3qU-bNfAc_KBRLpkXm8en5hH-MFEDaC3rby971Hvi5-u9syJYOUG9ygRZumssx1nOPkqtGi-wINr1Jcq_AieRsiApkq2FvSRVIO4pEp_4le7TsxO0Bv2Tu4eCXwSF53yXgECBY84cJgrMVxZUcLHE86ye7uT89MJ8s-4ck15_GcEZwJGbuxDSbWsD3B9b-h6PNpzvXZ7B7QQxo2s9iMKmo5lfMn8KxWXFPsfziWg98PlIyjOe8TCvGgyXlnRGZT5RlDQk7sPqbj9IWoVdoaH_l0D8KEiO0mWFfuScGJQ3v3PTQK6GsJuyL8ju0EjTZ6D8mdxlDg1hwiT6O2QnJQ5O_tHNOWYrkT8dzJ4-hQ_O1oUg95baKKdTnShgwc5G6VC6X-O4sJeX5aQRSNqhl-qqtZY_pLlyJRWeIXCX-l_GFyJh_9aOybJ&opi=122715837
+                - img [ref=f8e22]
+              - link [ref=f8e24] [cursor=pointer]:
+                - /url: https://adssettings.google.com/whythisad?source=display&reasons=AWUvr30JYavjfmF0Y2ulHzEyM-jKlyFpQO51-5rWzzyI5VdJWw4lLF8w2mBsUPNkOFtYyyRDO4Xdhdf7zacU3I7JB5nlyq0kAh4hPMC9et2cgFh1g2RPgGavn7pMkFaaW-yBG_iHuw2ugbzEJ882dPdvEuJdA_OFFqa5-o1YX23t1OYuaWP4gCvmufMDCC8xkiOA5kY8XAWLdcHHsAjkTADpVBjygETkxFFwCo0OdajOJyyAEnZy85YYUKzxydRIs9mIELW-_zfTWDxl9Z_l1MHD7FwFsqQS5zhpVDczPFqKeHX9JDjBwK0LmChnD62Sa0UazheMrIbEa7TxyW0lRL2o7fdz_1CcWS9gV3GyOpqKw9Eor7MxM_IMzaBF_E_CBKmqe-wKT_Eab4XSbdJ8CdYUflY-IXBoGQAMOdVKEk73BlQSOMxWKlrccMXZGm-4xdovnSHJFA_g3AVIWHpDonvbkJsngcKr9VzMWzkKSRiZLphmulpyEvR20y3iAgWttKeg4RFkAwhX5qqP_eXQ4ne7X5cfqWESv5lTet3-pcQx1zIowIF5QPjE_HuREtJRZnwvtKqleavgJGZE5zx-hhZOsIKlkxXvv3uhDcuvQ_W4Pwim7DunmD4chiaGFRzeCNG8YZltW9L9_Wxv-_kSPQxwtXDKpcsegpF4SsG4DVKnJjsM4SAziJut5A6uc3S1GeSdZApveIIf-u1gvUPqk-8aznYWQaFpsqQbpMXvlEQoYYwkhTFesGv_rIkaw85dTM5hKjI0ZDFyv0QNa9REojwNh82ttJJdoXjFPjqs5m5DtjQoZbIFKPtm0SJZTdVS4mBWiZMAA0tSaCCBeywN4y8rk-zT205evTeUyFIRwK_hjygbOhEq7BWp9LvRXOY9-F05yRki5cpE9EYmoPjMHUQx5j_6UiJN2pQ0YypngV2YOjzVtUFKHkmlCGwgvJHhpTqE01AKIhnpgjYWS5xHgXvlxefWtVJzF6UppCoikAsAUk4ekn00scDxGfvx8jk9biYcvkQp4zqL9MSiDopsOD00uGzFXV8GO5hKXr2SK8NL79IU1yRma-5Cq9SuuB4sPx1v-kKP_9Aa_djX8ozPtafShnyt94IK4S1MQhe-gudl3KIEwf_5GuahEsEYmMTLaXkez2X1zploLnzaUEYQ1x2WZJfkKuamc_GD-ASVxREBlXK_sFgSR9EwmHzbiwKx4nGepTzhzhAWIQ5OYq-wV4CP_2PqstWfdqlG4zMIHRrkLxSCYQGyiaN-eKxJuXErGqc6mnTWiEq5fmvyHIKeC6lFrtvHTirhlUUZtNRt4QqzzAZLqxA9Ge58cHbr2Q-zf_Ad8lGM3F8DHRqlmKTSu9-ZIUbHckCapENksuj7NMyMBkYwRojZLEnuBQJeKajz-moIuBYFEvkN2VGPdX5jH_8FoaTWZUoD38cXA_ct-2y5Yl4Tbt9qYY_MH5Wln-Fz2HxUEpDC0FSRqRMrwp6O68aUaiPHe7PwHGq0BJ_pPO6X5sKVgAENtQFmDIfGid9rocWiEhPWuDzEtbsccSJKTx3kiP2zN8tm4n1-gjYz522skHnvrRIRcZYn7iUgHtAlPeQGbz3HrXIcmfQwJCw8rRvp0ws729B0u8v5EtpSRm_O6W5pB2DjclQ7t_Rtl9MUdfE_bdI7y0A4WTktWpQZ0ZvK5fmH_DeL3qU-bNfAc_KBRLpkXm8en5hH-MFEDaC3rby971Hvi5-u9syJYOUG9ygRZumssx1nOPkqtGi-wINr1Jcq_AieRsiApkq2FvSRVIO4pEp_4le7TsxO0Bv2Tu4eCXwSF53yXgECBY84cJgrMVxZUcLHE86ye7uT89MJ8s-4ck15_GcEZwJGbuxDSbWsD3B9b-h6PNpzvXZ7B7QQxo2s9iMKmo5lfMn8KxWXFPsfziWg98PlIyjOe8TCvGgyXlnRGZT5RlDQk7sPqbj9IWoVdoaH_l0D8KEiO0mWFfuScGJQ3v3PTQK6GsJuyL8ju0EjTZ6D8mdxlDg1hwiT6O2QnJQ5O_tHNOWYrkT8dzJ4-hQ_O1oUg95baKKdTnShgwc5G6VC6X-O4sJeX5aQRSNqhl-qqtZY_pLlyJRWeIXCX-l_GFyJh_9aOybJ&opi=122715837
+                - img [ref=f8e26]
+            - img [ref=f8e29] [cursor=pointer]
+            - generic [ref=f8e40]:
+              - img [ref=f8e43]
+              - generic [ref=f8e46]:
+                - text: Ads by
+                - img [ref=f8e47]
+              - generic [ref=f8e50]:
+                - generic [ref=f8e53] [cursor=pointer]: Send feedback
+                - link [ref=f8e55] [cursor=pointer]:
+                  - /url: https://adssettings.google.com/whythisad?source=display&reasons=AWUvr30JYavjfmF0Y2ulHzEyM-jKlyFpQO51-5rWzzyI5VdJWw4lLF8w2mBsUPNkOFtYyyRDO4Xdhdf7zacU3I7JB5nlyq0kAh4hPMC9et2cgFh1g2RPgGavn7pMkFaaW-yBG_iHuw2ugbzEJ882dPdvEuJdA_OFFqa5-o1YX23t1OYuaWP4gCvmufMDCC8xkiOA5kY8XAWLdcHHsAjkTADpVBjygETkxFFwCo0OdajOJyyAEnZy85YYUKzxydRIs9mIELW-_zfTWDxl9Z_l1MHD7FwFsqQS5zhpVDczPFqKeHX9JDjBwK0LmChnD62Sa0UazheMrIbEa7TxyW0lRL2o7fdz_1CcWS9gV3GyOpqKw9Eor7MxM_IMzaBF_E_CBKmqe-wKT_Eab4XSbdJ8CdYUflY-IXBoGQAMOdVKEk73BlQSOMxWKlrccMXZGm-4xdovnSHJFA_g3AVIWHpDonvbkJsngcKr9VzMWzkKSRiZLphmulpyEvR20y3iAgWttKeg4RFkAwhX5qqP_eXQ4ne7X5cfqWESv5lTet3-pcQx1zIowIF5QPjE_HuREtJRZnwvtKqleavgJGZE5zx-hhZOsIKlkxXvv3uhDcuvQ_W4Pwim7DunmD4chiaGFRzeCNG8YZltW9L9_Wxv-_kSPQxwtXDKpcsegpF4SsG4DVKnJjsM4SAziJut5A6uc3S1GeSdZApveIIf-u1gvUPqk-8aznYWQaFpsqQbpMXvlEQoYYwkhTFesGv_rIkaw85dTM5hKjI0ZDFyv0QNa9REojwNh82ttJJdoXjFPjqs5m5DtjQoZbIFKPtm0SJZTdVS4mBWiZMAA0tSaCCBeywN4y8rk-zT205evTeUyFIRwK_hjygbOhEq7BWp9LvRXOY9-F05yRki5cpE9EYmoPjMHUQx5j_6UiJN2pQ0YypngV2YOjzVtUFKHkmlCGwgvJHhpTqE01AKIhnpgjYWS5xHgXvlxefWtVJzF6UppCoikAsAUk4ekn00scDxGfvx8jk9biYcvkQp4zqL9MSiDopsOD00uGzFXV8GO5hKXr2SK8NL79IU1yRma-5Cq9SuuB4sPx1v-kKP_9Aa_djX8ozPtafShnyt94IK4S1MQhe-gudl3KIEwf_5GuahEsEYmMTLaXkez2X1zploLnzaUEYQ1x2WZJfkKuamc_GD-ASVxREBlXK_sFgSR9EwmHzbiwKx4nGepTzhzhAWIQ5OYq-wV4CP_2PqstWfdqlG4zMIHRrkLxSCYQGyiaN-eKxJuXErGqc6mnTWiEq5fmvyHIKeC6lFrtvHTirhlUUZtNRt4QqzzAZLqxA9Ge58cHbr2Q-zf_Ad8lGM3F8DHRqlmKTSu9-ZIUbHckCapENksuj7NMyMBkYwRojZLEnuBQJeKajz-moIuBYFEvkN2VGPdX5jH_8FoaTWZUoD38cXA_ct-2y5Yl4Tbt9qYY_MH5Wln-Fz2HxUEpDC0FSRqRMrwp6O68aUaiPHe7PwHGq0BJ_pPO6X5sKVgAENtQFmDIfGid9rocWiEhPWuDzEtbsccSJKTx3kiP2zN8tm4n1-gjYz522skHnvrRIRcZYn7iUgHtAlPeQGbz3HrXIcmfQwJCw8rRvp0ws729B0u8v5EtpSRm_O6W5pB2DjclQ7t_Rtl9MUdfE_bdI7y0A4WTktWpQZ0ZvK5fmH_DeL3qU-bNfAc_KBRLpkXm8en5hH-MFEDaC3rby971Hvi5-u9syJYOUG9ygRZumssx1nOPkqtGi-wINr1Jcq_AieRsiApkq2FvSRVIO4pEp_4le7TsxO0Bv2Tu4eCXwSF53yXgECBY84cJgrMVxZUcLHE86ye7uT89MJ8s-4ck15_GcEZwJGbuxDSbWsD3B9b-h6PNpzvXZ7B7QQxo2s9iMKmo5lfMn8KxWXFPsfziWg98PlIyjOe8TCvGgyXlnRGZT5RlDQk7sPqbj9IWoVdoaH_l0D8KEiO0mWFfuScGJQ3v3PTQK6GsJuyL8ju0EjTZ6D8mdxlDg1hwiT6O2QnJQ5O_tHNOWYrkT8dzJ4-hQ_O1oUg95baKKdTnShgwc5G6VC6X-O4sJeX5aQRSNqhl-qqtZY_pLlyJRWeIXCX-l_GFyJh_9aOybJ&opi=122715837
+                  - generic [ref=f8e56]:
+                    - text: Why this ad?
+                    - img [ref=f8e57]
+            - generic [ref=f8e60]:
+              - generic [ref=f8e63] [cursor=pointer]: Ad was inappropriate
+              - generic [ref=f8e66] [cursor=pointer]: Not interested in this ad
+              - generic [ref=f8e69] [cursor=pointer]: Seen this ad multiple times
+              - generic [ref=f8e72] [cursor=pointer]: Ad covered content
+            - generic [ref=f8e78]: Thanks. Feedback improves Google ads
+            - generic [ref=f8e84]:
+              - text: Ad closed by
+              - img [ref=f8e85]
+        - heading "Check Box" [level=1] [ref=e144]
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - button "Expand all" [ref=e148] [cursor=pointer]:
+              - img [ref=e149]: 
+            - button "Collapse all" [ref=e151] [cursor=pointer]:
+              - img [ref=e152]: 
+          - list [ref=e154]:
+            - listitem [ref=e155]:
+              - generic [ref=e156]:
+                - button "Toggle" [ref=e157] [cursor=pointer]:
+                  - img [ref=e158]: 
+                - generic [ref=e160] [cursor=pointer]:
+                  - img [ref=e162]: 
+                  - img [ref=e165]: 
+                  - text: Home
+      - img "Build PlayWright tests with AI" [ref=e174] [cursor=pointer]
+    - contentinfo [ref=e175]:
+      - generic [ref=e176]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```

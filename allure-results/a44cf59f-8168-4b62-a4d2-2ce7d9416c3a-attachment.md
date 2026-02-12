@@ -1,0 +1,199 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - img "adplus-dvertising" [ref=e6] [cursor=pointer]
+    - iframe [ref=e9]:
+      - generic [active] [ref=f10e1]:
+        - generic [ref=f10e4]:
+          - generic [ref=f10e5]:
+            - generic "maind.supsi.ch" [ref=f10e6]:
+              - link "Master in Interaction Design - Apply Now" [ref=f10e7] [cursor=pointer]:
+                - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C6m24ViCNab3sEfOwhcIPwqbykQql4YmLhAGe3ZL7_Q7AjbcBEAEgxvvWeWD74YWDnAqgAaT2-t8DyAEBqQKHwzvb8721PuACAKgDAcgDCqoEiwJP0DbcPjHPZWdyhcAZWx_r2y52YSpR3tl9aIpwkFui2LonzfAtJBAHjKUHS6zlTKCuE-aCCUeUA7C85yALwREB0_CQ5Ut32GDMVvHl7I-UH5lvrCpG8iDUMvwWZA1QNxxI0u-TUnjtXyhrebi5tzPaVnhv41cM2dpIJ0RBlNzUq4LMT_xgYQita3-8GW482T1GSu82FtyqB0zVV7vxMj9bCgXQR7ryFLNkZvxO_N6Ujpi7XiGFHCZj3n502GIiaiEaNvEqbrTLMnnj6u23qFi2dALjCZHxdYmLT57fZ0r8j7VRApCMddEUT09ncuo2JMoDqLpV8mnjEicne241pzqNSSMl5b6LjTT1fLzABIG-ksTtA-AEAYgF8biJ-TmgBlGAB8SJhSCoB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDAIkeGAUBABGJ0BMgiri4CAoICACjoMAICAgICAlK7gA6gDSL39wTpYrv-x1drSkgPyCBthZHgtc3Vic3luLTM1MjA2MTczNDE2NjU1OTKxCfHcbW2orw37gAoDmAsByAsBogwDkAEBqg0CRlLIDQHiDRMIzqey1drSkgMVc1hBAh1Ckzyi6g0TCJXKstXa0pIDFXNYQQIdQpM8oogO____________AdgTCtAVAZgWAcoWAgoA-BYBgBcBshcOGAEqCjYxNjg1NzY1MDW6FwI4AaoYFwkAAAAAJjEpQRIKNjE2ODU3NjUwNRgBshgJEgKLVBhRIgEA0BgBshkBN8IZAggB&gclid=EAIaIQobChMIve-y1drSkgMVc1hBAh1CkzyiEAEYASAAEgIJ4PD_BwE&num=1&sig=AOD64_14IzdVTzH5DRO-kY8EYLn71Cwqng&client=ca-pub-4573231550355221&rf=4&nb=0&adurl=https://maind.supsi.ch/master-interaction-design/program%3Fgad_source%3D5%26gad_campaignid%3D15554731121
+            - link "Learn Product Design with our Master programme by Switzerland SUPSI maind.supsi.ch" [ref=f10e9] [cursor=pointer]:
+              - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C6m24ViCNab3sEfOwhcIPwqbykQql4YmLhAGe3ZL7_Q7AjbcBEAEgxvvWeWD74YWDnAqgAaT2-t8DyAEBqQKHwzvb8721PuACAKgDAcgDCqoEiwJP0DbcPjHPZWdyhcAZWx_r2y52YSpR3tl9aIpwkFui2LonzfAtJBAHjKUHS6zlTKCuE-aCCUeUA7C85yALwREB0_CQ5Ut32GDMVvHl7I-UH5lvrCpG8iDUMvwWZA1QNxxI0u-TUnjtXyhrebi5tzPaVnhv41cM2dpIJ0RBlNzUq4LMT_xgYQita3-8GW482T1GSu82FtyqB0zVV7vxMj9bCgXQR7ryFLNkZvxO_N6Ujpi7XiGFHCZj3n502GIiaiEaNvEqbrTLMnnj6u23qFi2dALjCZHxdYmLT57fZ0r8j7VRApCMddEUT09ncuo2JMoDqLpV8mnjEicne241pzqNSSMl5b6LjTT1fLzABIG-ksTtA-AEAYgF8biJ-TmgBlGAB8SJhSCoB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDAIkeGAUBABGJ0BMgiri4CAoICACjoMAICAgICAlK7gA6gDSL39wTpYrv-x1drSkgPyCBthZHgtc3Vic3luLTM1MjA2MTczNDE2NjU1OTKxCfHcbW2orw37gAoDmAsByAsBogwDkAEBqg0CRlLIDQHiDRMIzqey1drSkgMVc1hBAh1Ckzyi6g0TCJXKstXa0pIDFXNYQQIdQpM8oogO____________AdgTCtAVAZgWAcoWAgoA-BYBgBcBshcOGAEqCjYxNjg1NzY1MDW6FwI4AaoYFwkAAAAAJjEpQRIKNjE2ODU3NjUwNRgBshgJEgKLVBhRIgEA0BgBshkBN8IZAggB&gclid=EAIaIQobChMIve-y1drSkgMVc1hBAh1CkzyiEAEYASAAEgIJ4PD_BwE&num=1&sig=AOD64_14IzdVTzH5DRO-kY8EYLn71Cwqng&client=ca-pub-4573231550355221&rf=4&nb=7&adurl=https://maind.supsi.ch/master-interaction-design/program%3Fgad_source%3D5%26gad_campaignid%3D15554731121
+          - link "OPEN" [ref=f10e12] [cursor=pointer]:
+            - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C6m24ViCNab3sEfOwhcIPwqbykQql4YmLhAGe3ZL7_Q7AjbcBEAEgxvvWeWD74YWDnAqgAaT2-t8DyAEBqQKHwzvb8721PuACAKgDAcgDCqoEiwJP0DbcPjHPZWdyhcAZWx_r2y52YSpR3tl9aIpwkFui2LonzfAtJBAHjKUHS6zlTKCuE-aCCUeUA7C85yALwREB0_CQ5Ut32GDMVvHl7I-UH5lvrCpG8iDUMvwWZA1QNxxI0u-TUnjtXyhrebi5tzPaVnhv41cM2dpIJ0RBlNzUq4LMT_xgYQita3-8GW482T1GSu82FtyqB0zVV7vxMj9bCgXQR7ryFLNkZvxO_N6Ujpi7XiGFHCZj3n502GIiaiEaNvEqbrTLMnnj6u23qFi2dALjCZHxdYmLT57fZ0r8j7VRApCMddEUT09ncuo2JMoDqLpV8mnjEicne241pzqNSSMl5b6LjTT1fLzABIG-ksTtA-AEAYgF8biJ-TmgBlGAB8SJhSCoB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDAIkeGAUBABGJ0BMgiri4CAoICACjoMAICAgICAlK7gA6gDSL39wTpYrv-x1drSkgPyCBthZHgtc3Vic3luLTM1MjA2MTczNDE2NjU1OTKxCfHcbW2orw37gAoDmAsByAsBogwDkAEBqg0CRlLIDQHiDRMIzqey1drSkgMVc1hBAh1Ckzyi6g0TCJXKstXa0pIDFXNYQQIdQpM8oogO____________AdgTCtAVAZgWAcoWAgoA-BYBgBcBshcOGAEqCjYxNjg1NzY1MDW6FwI4AaoYFwkAAAAAJjEpQRIKNjE2ODU3NjUwNRgBshgJEgKLVBhRIgEA0BgBshkBN8IZAggB&gclid=EAIaIQobChMIve-y1drSkgMVc1hBAh1CkzyiEAEYASAAEgIJ4PD_BwE&num=1&sig=AOD64_14IzdVTzH5DRO-kY8EYLn71Cwqng&client=ca-pub-4573231550355221&rf=4&nb=8&adurl=https://maind.supsi.ch/master-interaction-design/program%3Fgad_source%3D5%26gad_campaignid%3D15554731121
+            - generic [ref=f10e13]: OPEN
+            - img [ref=f10e14]
+        - generic [ref=f10e16]:
+          - link [ref=f10e18] [cursor=pointer]:
+            - /url: https://adssettings.google.com/whythisad?source=display&reasons=AWUvr30dMA8zpAUpUZpMDu_tniMrFV9PVe8L3HXHZLuTjHaALZFhZFeiO-7248H2sOI_1wwOSx81K-6oGL60q-DBISjz-0yfxYSUQjxFWqnL5vo98sUpJfxgBsdlz9e7iqYpIENgyvkS1FlBA8OM5npF29gepwSLUKn8zJZ6yKsZVeDfAwm-WovktcPL_PsXqEF52nxN6LkCSTYoQGrXEyN8wv3fwESF5Unp1AsHoap7yfZcyRZzdfxuJtCf7-FSZQkxLnQi-YyNFSHFbwrW03rldcVdXJHdCvJmlA1wN-zL_p5w0eb7OOz3txce-lUYsZCh3HyyYisvh0r5mq2qApzsfIvU22L9Ximzd2aOm33CT_ka1Uqr3eixju_fODjikL0F9T2x10kby3CHtttyIo0mh9eKRnH4Ap8iESWznuJYSsKL1KwMqusG9zVbhJowxQBexwIiWeAwE14wwiTWQ1_CZUj7d3KgrxrC_u5ZnehYw2IpteANo555Rubqg0qPevqa8pRn9W6w5XBdYlLo9tmaicuTJHUKUaCSlyXarIuVGEslFG97V45sPA0W7IUeCPuxSl6UaXtTVX3wFi82xiHhh5h_HWnBtiFK4uBAD2x2d0O1XfuDZ7KEFUd2_F9jgrcTC-maMXC2vuGGk2BCahUOqbb2dhTDH9SE622T9UdfaU2Wh6KxTXhc7TSOVGT-fFcMeSz02yvHckAP4txY9UfTvuWO4OYEWsUeqNUwZxppNoxYpscYNC9nBfA0nFIs_9C17-b6ynvQPXRHdxXIg5-ptG4jUwYv7aZXL4cstX7snpzxkazL85eKCGAMaEOEuvIXCTQjL2MDTeto5J6osuO1UNv6rDh8dGSPtf4w0PFzv9NOukKW5X4z7utoPSVrQAzg07lhp8hcQMmpTHQnvvk367YK_HOEsBzptf0dEAIl1z-G7SQPNqbjWg3Us5MSNBwVAw1H8FS_IJO9I3_cH2oNR4avDI0Cpqhfe6GymuIG81LLqoy-vTh3o0mTPgePdxaSCGzJpjugvr6lzHcSgWq7HkhzOf3rHuWwel0qWdttb4f8cuIMpJMqu7yy8dblOWv9w-vJNiVj2DqrkaaP3ZTQ7u3PQpQAWhUx1_AOoQRz0CGw0CRr7WuRiI65NWGRq8D580YsxFez4zZgEjGMpsMCB8B2HIxUTrnqJg1iVeyGi2FpZIe1qYw0FklOBM1OuTaCkwhaOzFmnL6wRL9Si7xbrtAU-_6vWPP4yVdpkgrR_BPiVYCwEaL7_ENa3gChswHxV3-Y139GfrR3YcDvNckbKaQ9r995-juvLt-DQB1rnrrS5j0njSD0HdES6R1LqkfVg05P6n1RpgcYlo6wnJBq4XgEpp7kICKGnacUzsrDaNBFzIHK87Q69ilOp14AZXc_CE8CU5SAfOS42O8_Wx1aKYX4GTMhN0InPzcyVpHgaCWm5cESmVQ8vMpe5a_5FeAw8PUfLyz40eYY2ANdyNrhZGh_P2DdSrtNWM_nXWGqjTWSJz2yHjPzF_pS7zMVDc68WqswMU0sZ27fJ95Ab-7uGR6PUev33_062BNCiNZoui1d113F0K3_YrMFFvP80IchKSRcaJ52mhFc3Ndbr8HRVSJwasTPyYnL5Ik6_mCLiGH8uE1eCB6A6dtprGWDRf6f6HaL2fGh6XIxiDb6lUCwmaXQWdqjVKhhrS_bn19ijMpoXWSKfsj0uQAGiSEIX7p7Ais4MblygX6_Yzq47jelQzytTLE334SNLsZBQ1-qxp_QrRZCppj3X5qAhCXqKJLJqAWClQFCOny0MXAvrzjP83shpiNZlVB5QVah-TjBZdCg8eBKm6BDBngCA1h_6hWWP7cTimyBLEELebi4CrO5PKVS5GHt5R9GnZKnYJcaj80sGRhLFFCDtGy6k0Sxmn5mA5SWqjd9nEZS2rsr2hvwGKVofbDhAzc3WFwhRmESmaMDAA4m1VZKDD8PmUDfm9SW2Ik1RchMKH2XsUX3YeCJyhfB7Ve2rTYmq6A_bhNpz3f6gN0Y-qCmxBayKrYSXgjxgMXN5ij-EweOc_9DQTC1Vh1vAjxxF94x2axI9VSXQaeubl6Ty8_mhLSS-ncQ1B3L44ABsMY4PRD8yUphLHtAESNR4eTg784naBQw67gY5sr9buy_OifbbYnel_TLGnzU4C69NzRDV16NrWdCu-QrlK3hhevTO61j3yuxpNEYjakxHMrIF6u7d4ByVeFC&opi=122715837
+            - img [ref=f10e20]
+          - link [ref=f10e22] [cursor=pointer]:
+            - /url: https://adssettings.google.com/whythisad?source=display&reasons=AWUvr30dMA8zpAUpUZpMDu_tniMrFV9PVe8L3HXHZLuTjHaALZFhZFeiO-7248H2sOI_1wwOSx81K-6oGL60q-DBISjz-0yfxYSUQjxFWqnL5vo98sUpJfxgBsdlz9e7iqYpIENgyvkS1FlBA8OM5npF29gepwSLUKn8zJZ6yKsZVeDfAwm-WovktcPL_PsXqEF52nxN6LkCSTYoQGrXEyN8wv3fwESF5Unp1AsHoap7yfZcyRZzdfxuJtCf7-FSZQkxLnQi-YyNFSHFbwrW03rldcVdXJHdCvJmlA1wN-zL_p5w0eb7OOz3txce-lUYsZCh3HyyYisvh0r5mq2qApzsfIvU22L9Ximzd2aOm33CT_ka1Uqr3eixju_fODjikL0F9T2x10kby3CHtttyIo0mh9eKRnH4Ap8iESWznuJYSsKL1KwMqusG9zVbhJowxQBexwIiWeAwE14wwiTWQ1_CZUj7d3KgrxrC_u5ZnehYw2IpteANo555Rubqg0qPevqa8pRn9W6w5XBdYlLo9tmaicuTJHUKUaCSlyXarIuVGEslFG97V45sPA0W7IUeCPuxSl6UaXtTVX3wFi82xiHhh5h_HWnBtiFK4uBAD2x2d0O1XfuDZ7KEFUd2_F9jgrcTC-maMXC2vuGGk2BCahUOqbb2dhTDH9SE622T9UdfaU2Wh6KxTXhc7TSOVGT-fFcMeSz02yvHckAP4txY9UfTvuWO4OYEWsUeqNUwZxppNoxYpscYNC9nBfA0nFIs_9C17-b6ynvQPXRHdxXIg5-ptG4jUwYv7aZXL4cstX7snpzxkazL85eKCGAMaEOEuvIXCTQjL2MDTeto5J6osuO1UNv6rDh8dGSPtf4w0PFzv9NOukKW5X4z7utoPSVrQAzg07lhp8hcQMmpTHQnvvk367YK_HOEsBzptf0dEAIl1z-G7SQPNqbjWg3Us5MSNBwVAw1H8FS_IJO9I3_cH2oNR4avDI0Cpqhfe6GymuIG81LLqoy-vTh3o0mTPgePdxaSCGzJpjugvr6lzHcSgWq7HkhzOf3rHuWwel0qWdttb4f8cuIMpJMqu7yy8dblOWv9w-vJNiVj2DqrkaaP3ZTQ7u3PQpQAWhUx1_AOoQRz0CGw0CRr7WuRiI65NWGRq8D580YsxFez4zZgEjGMpsMCB8B2HIxUTrnqJg1iVeyGi2FpZIe1qYw0FklOBM1OuTaCkwhaOzFmnL6wRL9Si7xbrtAU-_6vWPP4yVdpkgrR_BPiVYCwEaL7_ENa3gChswHxV3-Y139GfrR3YcDvNckbKaQ9r995-juvLt-DQB1rnrrS5j0njSD0HdES6R1LqkfVg05P6n1RpgcYlo6wnJBq4XgEpp7kICKGnacUzsrDaNBFzIHK87Q69ilOp14AZXc_CE8CU5SAfOS42O8_Wx1aKYX4GTMhN0InPzcyVpHgaCWm5cESmVQ8vMpe5a_5FeAw8PUfLyz40eYY2ANdyNrhZGh_P2DdSrtNWM_nXWGqjTWSJz2yHjPzF_pS7zMVDc68WqswMU0sZ27fJ95Ab-7uGR6PUev33_062BNCiNZoui1d113F0K3_YrMFFvP80IchKSRcaJ52mhFc3Ndbr8HRVSJwasTPyYnL5Ik6_mCLiGH8uE1eCB6A6dtprGWDRf6f6HaL2fGh6XIxiDb6lUCwmaXQWdqjVKhhrS_bn19ijMpoXWSKfsj0uQAGiSEIX7p7Ais4MblygX6_Yzq47jelQzytTLE334SNLsZBQ1-qxp_QrRZCppj3X5qAhCXqKJLJqAWClQFCOny0MXAvrzjP83shpiNZlVB5QVah-TjBZdCg8eBKm6BDBngCA1h_6hWWP7cTimyBLEELebi4CrO5PKVS5GHt5R9GnZKnYJcaj80sGRhLFFCDtGy6k0Sxmn5mA5SWqjd9nEZS2rsr2hvwGKVofbDhAzc3WFwhRmESmaMDAA4m1VZKDD8PmUDfm9SW2Ik1RchMKH2XsUX3YeCJyhfB7Ve2rTYmq6A_bhNpz3f6gN0Y-qCmxBayKrYSXgjxgMXN5ij-EweOc_9DQTC1Vh1vAjxxF94x2axI9VSXQaeubl6Ty8_mhLSS-ncQ1B3L44ABsMY4PRD8yUphLHtAESNR4eTg784naBQw67gY5sr9buy_OifbbYnel_TLGnzU4C69NzRDV16NrWdCu-QrlK3hhevTO61j3yuxpNEYjakxHMrIF6u7d4ByVeFC&opi=122715837
+            - img [ref=f10e24]
+        - img [ref=f10e27] [cursor=pointer]
+        - generic [ref=f10e39]:
+          - img [ref=f10e42]
+          - generic [ref=f10e45]:
+            - text: Ads by
+            - img [ref=f10e46]
+          - generic [ref=f10e49]:
+            - generic [ref=f10e52] [cursor=pointer]: Send feedback
+            - link [ref=f10e54] [cursor=pointer]:
+              - /url: https://adssettings.google.com/whythisad?source=display&reasons=AWUvr30dMA8zpAUpUZpMDu_tniMrFV9PVe8L3HXHZLuTjHaALZFhZFeiO-7248H2sOI_1wwOSx81K-6oGL60q-DBISjz-0yfxYSUQjxFWqnL5vo98sUpJfxgBsdlz9e7iqYpIENgyvkS1FlBA8OM5npF29gepwSLUKn8zJZ6yKsZVeDfAwm-WovktcPL_PsXqEF52nxN6LkCSTYoQGrXEyN8wv3fwESF5Unp1AsHoap7yfZcyRZzdfxuJtCf7-FSZQkxLnQi-YyNFSHFbwrW03rldcVdXJHdCvJmlA1wN-zL_p5w0eb7OOz3txce-lUYsZCh3HyyYisvh0r5mq2qApzsfIvU22L9Ximzd2aOm33CT_ka1Uqr3eixju_fODjikL0F9T2x10kby3CHtttyIo0mh9eKRnH4Ap8iESWznuJYSsKL1KwMqusG9zVbhJowxQBexwIiWeAwE14wwiTWQ1_CZUj7d3KgrxrC_u5ZnehYw2IpteANo555Rubqg0qPevqa8pRn9W6w5XBdYlLo9tmaicuTJHUKUaCSlyXarIuVGEslFG97V45sPA0W7IUeCPuxSl6UaXtTVX3wFi82xiHhh5h_HWnBtiFK4uBAD2x2d0O1XfuDZ7KEFUd2_F9jgrcTC-maMXC2vuGGk2BCahUOqbb2dhTDH9SE622T9UdfaU2Wh6KxTXhc7TSOVGT-fFcMeSz02yvHckAP4txY9UfTvuWO4OYEWsUeqNUwZxppNoxYpscYNC9nBfA0nFIs_9C17-b6ynvQPXRHdxXIg5-ptG4jUwYv7aZXL4cstX7snpzxkazL85eKCGAMaEOEuvIXCTQjL2MDTeto5J6osuO1UNv6rDh8dGSPtf4w0PFzv9NOukKW5X4z7utoPSVrQAzg07lhp8hcQMmpTHQnvvk367YK_HOEsBzptf0dEAIl1z-G7SQPNqbjWg3Us5MSNBwVAw1H8FS_IJO9I3_cH2oNR4avDI0Cpqhfe6GymuIG81LLqoy-vTh3o0mTPgePdxaSCGzJpjugvr6lzHcSgWq7HkhzOf3rHuWwel0qWdttb4f8cuIMpJMqu7yy8dblOWv9w-vJNiVj2DqrkaaP3ZTQ7u3PQpQAWhUx1_AOoQRz0CGw0CRr7WuRiI65NWGRq8D580YsxFez4zZgEjGMpsMCB8B2HIxUTrnqJg1iVeyGi2FpZIe1qYw0FklOBM1OuTaCkwhaOzFmnL6wRL9Si7xbrtAU-_6vWPP4yVdpkgrR_BPiVYCwEaL7_ENa3gChswHxV3-Y139GfrR3YcDvNckbKaQ9r995-juvLt-DQB1rnrrS5j0njSD0HdES6R1LqkfVg05P6n1RpgcYlo6wnJBq4XgEpp7kICKGnacUzsrDaNBFzIHK87Q69ilOp14AZXc_CE8CU5SAfOS42O8_Wx1aKYX4GTMhN0InPzcyVpHgaCWm5cESmVQ8vMpe5a_5FeAw8PUfLyz40eYY2ANdyNrhZGh_P2DdSrtNWM_nXWGqjTWSJz2yHjPzF_pS7zMVDc68WqswMU0sZ27fJ95Ab-7uGR6PUev33_062BNCiNZoui1d113F0K3_YrMFFvP80IchKSRcaJ52mhFc3Ndbr8HRVSJwasTPyYnL5Ik6_mCLiGH8uE1eCB6A6dtprGWDRf6f6HaL2fGh6XIxiDb6lUCwmaXQWdqjVKhhrS_bn19ijMpoXWSKfsj0uQAGiSEIX7p7Ais4MblygX6_Yzq47jelQzytTLE334SNLsZBQ1-qxp_QrRZCppj3X5qAhCXqKJLJqAWClQFCOny0MXAvrzjP83shpiNZlVB5QVah-TjBZdCg8eBKm6BDBngCA1h_6hWWP7cTimyBLEELebi4CrO5PKVS5GHt5R9GnZKnYJcaj80sGRhLFFCDtGy6k0Sxmn5mA5SWqjd9nEZS2rsr2hvwGKVofbDhAzc3WFwhRmESmaMDAA4m1VZKDD8PmUDfm9SW2Ik1RchMKH2XsUX3YeCJyhfB7Ve2rTYmq6A_bhNpz3f6gN0Y-qCmxBayKrYSXgjxgMXN5ij-EweOc_9DQTC1Vh1vAjxxF94x2axI9VSXQaeubl6Ty8_mhLSS-ncQ1B3L44ABsMY4PRD8yUphLHtAESNR4eTg784naBQw67gY5sr9buy_OifbbYnel_TLGnzU4C69NzRDV16NrWdCu-QrlK3hhevTO61j3yuxpNEYjakxHMrIF6u7d4ByVeFC&opi=122715837
+              - generic [ref=f10e55]:
+                - text: Why this ad?
+                - img [ref=f10e56]
+        - generic [ref=f10e59]:
+          - generic [ref=f10e62] [cursor=pointer]: Not interested in this ad
+          - generic [ref=f10e65] [cursor=pointer]: Seen this ad multiple times
+          - generic [ref=f10e68] [cursor=pointer]: Ad was inappropriate
+          - generic [ref=f10e71] [cursor=pointer]: Ad covered content
+        - generic [ref=f10e77]: Thanks. Feedback improves Google ads
+        - generic [ref=f10e83]:
+          - text: Ad closed by
+          - img [ref=f10e84]
+  - generic [ref=e10]:
+    - banner [ref=e11]:
+      - link [ref=e12]:
+        - /url: https://demoqa.com
+        - img [ref=e13]
+    - generic [ref=e16]:
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e22] [cursor=pointer]:
+            - generic [ref=e23]:
+              - img [ref=e25]
+              - text: Elements
+            - img [ref=e30]
+          - list [ref=e35]:
+            - listitem [ref=e36] [cursor=pointer]:
+              - img [ref=e37]
+              - generic [ref=e39]: Text Box
+            - listitem [ref=e40] [cursor=pointer]:
+              - img [ref=e41]
+              - generic [ref=e43]: Check Box
+            - listitem [ref=e44] [cursor=pointer]:
+              - img [ref=e45]
+              - generic [ref=e47]: Radio Button
+            - listitem [ref=e48] [cursor=pointer]:
+              - img [ref=e49]
+              - generic [ref=e51]: Web Tables
+            - listitem [ref=e52] [cursor=pointer]:
+              - img [ref=e53]
+              - generic [ref=e55]: Buttons
+            - listitem [ref=e56] [cursor=pointer]:
+              - img [ref=e57]
+              - generic [ref=e59]: Links
+            - listitem [ref=e60] [cursor=pointer]:
+              - img [ref=e61]
+              - generic [ref=e63]: Broken Links - Images
+            - listitem [ref=e64] [cursor=pointer]:
+              - img [ref=e65]
+              - generic [ref=e67]: Upload and Download
+            - listitem [ref=e68] [cursor=pointer]:
+              - img [ref=e69]
+              - generic [ref=e71]: Dynamic Properties
+        - generic [ref=e74] [cursor=pointer]:
+          - generic [ref=e75]:
+            - img [ref=e77]
+            - text: Forms
+          - img [ref=e83]
+        - generic [ref=e89] [cursor=pointer]:
+          - generic [ref=e90]:
+            - img [ref=e92]
+            - text: Alerts, Frame & Windows
+          - img [ref=e97]
+        - generic [ref=e103] [cursor=pointer]:
+          - generic [ref=e104]:
+            - img [ref=e106]
+            - text: Widgets
+          - img [ref=e111]
+        - generic [ref=e117] [cursor=pointer]:
+          - generic [ref=e118]:
+            - img [ref=e120]
+            - text: Interactions
+          - img [ref=e125]
+        - generic [ref=e131] [cursor=pointer]:
+          - generic [ref=e132]:
+            - img [ref=e134]
+            - text: Book Store Application
+          - img [ref=e139]
+      - generic [ref=e143]:
+        - iframe [ref=e146]:
+          - generic [active] [ref=f12e1]:
+            - generic [ref=f12e5]:
+              - generic [ref=f12e6]:
+                - generic "maind.supsi.ch" [ref=f12e7]:
+                  - link "Master in Interaction Design" [ref=f12e8] [cursor=pointer]:
+                    - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C_IOiViCNaaTVHuf9hcIPtMfmyAyl4YmLhAGe3ZL7_Q7AjbcBEAEgxvvWeWD74YWDnAqgAaT2-t8DyAEBqQLDjKrz5cW1PuACAKgDAcgDCqoEjwJP0OrMY8aNth3ujGoLti0RLt-rnA_DA6OKNC_-5PE5KA5n0J0y889bpN_F4kRhDO7s48UDR4rxCEmCXXeGSnCwp1l6llbDixPbMiXvxPxOreTRq8us0payxAO3vrNir0Dq4E-EklGXBrrGHB7rQU3RLRh498F6to5bjEY3T_-bPL5Hh1QLMsHwiEIRxl6D7mtf-gV4kmqmQjYkFway4Ao6yCCkKHnDj8diD4s_I79lGSYLy9Vb-h1QrLWY9NgM3HRfBhpuSgBGx4OT9NIPTCGcAe0sYbIYB-E9yyYzIR4kx0gYWPbb592jiEJ6WafS_Y9Kzo9DVCzpRrRPrTPn49KSqqaJ912yeqTQOFP4BCNCwASBvpLE7QPgBAGIBfG4ifk5oAZRgAfEiYUgqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggwCJHhgFAQARidATIIq4uAgKCAgAo6DACAgICAgJSu4AOoA0i9_cE6WLCRstXa0pID8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQnx3G1tqK8N-4AKA5gLAcgLAaIMA5ABAaoNAkZSyA0B4g0TCKa_stXa0pIDFed-QQIdtKMZyeoNEwjO4bLV2tKSAxXnfkECHbSjGcmIDv___________wHYEwrQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo2MTY4NTc2NTA1uhcCOAGqGBcJAQAAAHCH_0ASCjYxNjg1NzY1MDUYAbIYCRICi1QYUSIBANAYAbIZATfCGQIIAQ&gclid=EAIaIQobChMIpNi_1drSkgMV535BAh20oxnJEAEYASAAEgLisfD_BwE&num=1&sig=AOD64_22J0Rw2pxDw8Kxi-YUb5sZ0ER2Qg&client=ca-pub-4573231550355221&rf=4&nb=0&adurl=https://maind.supsi.ch/master-interaction-design/program%3Fgad_source%3D5%26gad_campaignid%3D15554731121
+                - generic "maind.supsi.ch" [ref=f12e9]:
+                  - link "Apply Now" [ref=f12e10] [cursor=pointer]:
+                    - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C_IOiViCNaaTVHuf9hcIPtMfmyAyl4YmLhAGe3ZL7_Q7AjbcBEAEgxvvWeWD74YWDnAqgAaT2-t8DyAEBqQLDjKrz5cW1PuACAKgDAcgDCqoEjwJP0OrMY8aNth3ujGoLti0RLt-rnA_DA6OKNC_-5PE5KA5n0J0y889bpN_F4kRhDO7s48UDR4rxCEmCXXeGSnCwp1l6llbDixPbMiXvxPxOreTRq8us0payxAO3vrNir0Dq4E-EklGXBrrGHB7rQU3RLRh498F6to5bjEY3T_-bPL5Hh1QLMsHwiEIRxl6D7mtf-gV4kmqmQjYkFway4Ao6yCCkKHnDj8diD4s_I79lGSYLy9Vb-h1QrLWY9NgM3HRfBhpuSgBGx4OT9NIPTCGcAe0sYbIYB-E9yyYzIR4kx0gYWPbb592jiEJ6WafS_Y9Kzo9DVCzpRrRPrTPn49KSqqaJ912yeqTQOFP4BCNCwASBvpLE7QPgBAGIBfG4ifk5oAZRgAfEiYUgqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggwCJHhgFAQARidATIIq4uAgKCAgAo6DACAgICAgJSu4AOoA0i9_cE6WLCRstXa0pID8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQnx3G1tqK8N-4AKA5gLAcgLAaIMA5ABAaoNAkZSyA0B4g0TCKa_stXa0pIDFed-QQIdtKMZyeoNEwjO4bLV2tKSAxXnfkECHbSjGcmIDv___________wHYEwrQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo2MTY4NTc2NTA1uhcCOAGqGBcJAQAAAHCH_0ASCjYxNjg1NzY1MDUYAbIYCRICi1QYUSIBANAYAbIZATfCGQIIAQ&gclid=EAIaIQobChMIpNi_1drSkgMV535BAh20oxnJEAEYASAAEgLisfD_BwE&num=1&sig=AOD64_22J0Rw2pxDw8Kxi-YUb5sZ0ER2Qg&client=ca-pub-4573231550355221&rf=4&nb=0&adurl=https://maind.supsi.ch/master-interaction-design/program%3Fgad_source%3D5%26gad_campaignid%3D15554731121
+                - link "Learn Product Design with our Master programme by Switzerland SUPSI" [ref=f12e12] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C_IOiViCNaaTVHuf9hcIPtMfmyAyl4YmLhAGe3ZL7_Q7AjbcBEAEgxvvWeWD74YWDnAqgAaT2-t8DyAEBqQLDjKrz5cW1PuACAKgDAcgDCqoEjwJP0OrMY8aNth3ujGoLti0RLt-rnA_DA6OKNC_-5PE5KA5n0J0y889bpN_F4kRhDO7s48UDR4rxCEmCXXeGSnCwp1l6llbDixPbMiXvxPxOreTRq8us0payxAO3vrNir0Dq4E-EklGXBrrGHB7rQU3RLRh498F6to5bjEY3T_-bPL5Hh1QLMsHwiEIRxl6D7mtf-gV4kmqmQjYkFway4Ao6yCCkKHnDj8diD4s_I79lGSYLy9Vb-h1QrLWY9NgM3HRfBhpuSgBGx4OT9NIPTCGcAe0sYbIYB-E9yyYzIR4kx0gYWPbb592jiEJ6WafS_Y9Kzo9DVCzpRrRPrTPn49KSqqaJ912yeqTQOFP4BCNCwASBvpLE7QPgBAGIBfG4ifk5oAZRgAfEiYUgqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggwCJHhgFAQARidATIIq4uAgKCAgAo6DACAgICAgJSu4AOoA0i9_cE6WLCRstXa0pID8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQnx3G1tqK8N-4AKA5gLAcgLAaIMA5ABAaoNAkZSyA0B4g0TCKa_stXa0pIDFed-QQIdtKMZyeoNEwjO4bLV2tKSAxXnfkECHbSjGcmIDv___________wHYEwrQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo2MTY4NTc2NTA1uhcCOAGqGBcJAQAAAHCH_0ASCjYxNjg1NzY1MDUYAbIYCRICi1QYUSIBANAYAbIZATfCGQIIAQ&gclid=EAIaIQobChMIpNi_1drSkgMV535BAh20oxnJEAEYASAAEgLisfD_BwE&num=1&sig=AOD64_22J0Rw2pxDw8Kxi-YUb5sZ0ER2Qg&client=ca-pub-4573231550355221&rf=4&nb=7&adurl=https://maind.supsi.ch/master-interaction-design/program%3Fgad_source%3D5%26gad_campaignid%3D15554731121
+              - generic [ref=f12e15]:
+                - generic "maind.supsi.ch" [ref=f12e17]:
+                  - link "maind.supsi.ch" [ref=f12e18] [cursor=pointer]:
+                    - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C_IOiViCNaaTVHuf9hcIPtMfmyAyl4YmLhAGe3ZL7_Q7AjbcBEAEgxvvWeWD74YWDnAqgAaT2-t8DyAEBqQLDjKrz5cW1PuACAKgDAcgDCqoEjwJP0OrMY8aNth3ujGoLti0RLt-rnA_DA6OKNC_-5PE5KA5n0J0y889bpN_F4kRhDO7s48UDR4rxCEmCXXeGSnCwp1l6llbDixPbMiXvxPxOreTRq8us0payxAO3vrNir0Dq4E-EklGXBrrGHB7rQU3RLRh498F6to5bjEY3T_-bPL5Hh1QLMsHwiEIRxl6D7mtf-gV4kmqmQjYkFway4Ao6yCCkKHnDj8diD4s_I79lGSYLy9Vb-h1QrLWY9NgM3HRfBhpuSgBGx4OT9NIPTCGcAe0sYbIYB-E9yyYzIR4kx0gYWPbb592jiEJ6WafS_Y9Kzo9DVCzpRrRPrTPn49KSqqaJ912yeqTQOFP4BCNCwASBvpLE7QPgBAGIBfG4ifk5oAZRgAfEiYUgqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggwCJHhgFAQARidATIIq4uAgKCAgAo6DACAgICAgJSu4AOoA0i9_cE6WLCRstXa0pID8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQnx3G1tqK8N-4AKA5gLAcgLAaIMA5ABAaoNAkZSyA0B4g0TCKa_stXa0pIDFed-QQIdtKMZyeoNEwjO4bLV2tKSAxXnfkECHbSjGcmIDv___________wHYEwrQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo2MTY4NTc2NTA1uhcCOAGqGBcJAQAAAHCH_0ASCjYxNjg1NzY1MDUYAbIYCRICi1QYUSIBANAYAbIZATfCGQIIAQ&gclid=EAIaIQobChMIpNi_1drSkgMV535BAh20oxnJEAEYASAAEgLisfD_BwE&num=1&sig=AOD64_22J0Rw2pxDw8Kxi-YUb5sZ0ER2Qg&client=ca-pub-4573231550355221&rf=4&nb=1&adurl=https://maind.supsi.ch/master-interaction-design/program%3Fgad_source%3D5%26gad_campaignid%3D15554731121
+                - link "OPEN" [ref=f12e21] [cursor=pointer]:
+                  - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=C_IOiViCNaaTVHuf9hcIPtMfmyAyl4YmLhAGe3ZL7_Q7AjbcBEAEgxvvWeWD74YWDnAqgAaT2-t8DyAEBqQLDjKrz5cW1PuACAKgDAcgDCqoEjwJP0OrMY8aNth3ujGoLti0RLt-rnA_DA6OKNC_-5PE5KA5n0J0y889bpN_F4kRhDO7s48UDR4rxCEmCXXeGSnCwp1l6llbDixPbMiXvxPxOreTRq8us0payxAO3vrNir0Dq4E-EklGXBrrGHB7rQU3RLRh498F6to5bjEY3T_-bPL5Hh1QLMsHwiEIRxl6D7mtf-gV4kmqmQjYkFway4Ao6yCCkKHnDj8diD4s_I79lGSYLy9Vb-h1QrLWY9NgM3HRfBhpuSgBGx4OT9NIPTCGcAe0sYbIYB-E9yyYzIR4kx0gYWPbb592jiEJ6WafS_Y9Kzo9DVCzpRrRPrTPn49KSqqaJ912yeqTQOFP4BCNCwASBvpLE7QPgBAGIBfG4ifk5oAZRgAfEiYUgqAenzLECqAfi2LECqAemvhuoB8zOsQKoB_PRG6gHltgbqAeqm7ECqAeOzhuoB5PYG6gH8OAbqAfulrECqAf-nrECqAevvrECqAfVyRuoB9m2sQKoB5oGqAf_nrECqAffn7ECqAf4wrECqAf7wrEC2AcB0ggwCJHhgFAQARidATIIq4uAgKCAgAo6DACAgICAgJSu4AOoA0i9_cE6WLCRstXa0pID8ggbYWR4LXN1YnN5bi0zNTIwNjE3MzQxNjY1NTkysQnx3G1tqK8N-4AKA5gLAcgLAaIMA5ABAaoNAkZSyA0B4g0TCKa_stXa0pIDFed-QQIdtKMZyeoNEwjO4bLV2tKSAxXnfkECHbSjGcmIDv___________wHYEwrQFQGYFgHKFgIKAPgWAYAXAbIXDhgBKgo2MTY4NTc2NTA1uhcCOAGqGBcJAQAAAHCH_0ASCjYxNjg1NzY1MDUYAbIYCRICi1QYUSIBANAYAbIZATfCGQIIAQ&gclid=EAIaIQobChMIpNi_1drSkgMV535BAh20oxnJEAEYASAAEgLisfD_BwE&num=1&sig=AOD64_22J0Rw2pxDw8Kxi-YUb5sZ0ER2Qg&client=ca-pub-4573231550355221&rf=4&nb=8&adurl=https://maind.supsi.ch/master-interaction-design/program%3Fgad_source%3D5%26gad_campaignid%3D15554731121
+                  - generic [ref=f12e22]: OPEN
+                  - img [ref=f12e23]
+            - generic [ref=f12e25]:
+              - link [ref=f12e27] [cursor=pointer]:
+                - /url: https://adssettings.google.com/whythisad?source=display&reasons=AWUvr32nDTmxcKfz0gYyGYx3DjYjyK57er8Q06CubTb5TVkWkEcZvMN-lm08k1NMBDiOW43q4iNjOPjt1c6E-5San1eKPnOMEJ16ntaXs9q18ATwUZsWyMxWifTwSuJCcX6w3jW0oZPIme6bk7TtqLtmC2ATi7S9FWH1mvbQtktQABjd2Pbj0HKLRtGua-EnCvcSnvKEoylnfNLgvLr17lEHJ6_iygHm-lSq8IZCPZwjTNCzuUi4qy7FgHdrkbngg_TOkY-dkCnOQOZaY29ASYEnLMOrdntsYftIkErarewE2TuFWHQo3-A9l-JkCgHhIEdk_esO5iJ-aAP2ST2LVAYK8K0XEOMSxUhiU5mviz3xb-L2GSawFNSE1xsrYQMl-31gJYJTodV7Ot9xjwuWOyTvhMe6N4LvLrwcD7irflSkUeSFimCjrKXJ_VRZko5346divZRxkvj7FTkcZ0Ebvx7gbQ4prii2yl_eVpSxYYql-UPoWltEzDRxGeszBp43EE5aazS4HdBjr56voH7ryJoAuw5bAY4nwGOsbMD1Zawyy7AC9nOhfyh1zaqu0QdaXWXFC4IjncijHFF4Guxx9UEy3iczpGRZNuTyAletrMl_lAqRl9LLYj6HF78cB52Pk4bwtFZ6FsOJydByqAo9EZtPCGq64oM0La89gc2KEghPv0nmba6htDPajGf01MqXzWBipUNl_skuYF0FnR0QjIWNC0rV5MnEYG62zCN1FT_i1o2po36JQ5GHzwpqGJtdYNIf6c94RycYckC-hzvppM5xbFJce3Ohsz8m3_6u8zoPBo0vZpg1qmHtF-a7lLoL9u5y0Vcby9Oc3x1EwVCV1QtYyoAxYyZBY4Ij62ObsyiWr8iv8JcfOSrGsP5-wyTAutxfRS_9XwBiK165jglxZMeUBNx1k5FqpeK7-wMFMRlKst7BW4ALbaOSWb5DucbmOacbaeD0RRcc8j5YHK2XMz8YogbzojsKz9O6SIR3K3e6m3EuVTRhE9aZY1CReqSx1gijN8jOH8iVQVQnlBbK2zXi-yxHkXcihJDwNqChRn2ZbNrUcV78fn7M0YkL5pYky9_vJZHT8afeTW9ohBVabg_R2CZY9RR-MI50z2nzWu2-KVl3FdK9DiYz1varKwBhZ_rNKw5CxnKFOcqyd5t65KMstUOGwYIFLCNqo0thqhlLOtSCTxYV3R2T21-HW53N_ZSPZOF48nGPpFCUi5uoO-eo5k-QWyAZV8riPkeP-v0B-g6E3q4CvBRrRLAxQCV_2r8MUwlhjY3IQhoNFVIOihtCQuFg8O__MZUxKtFrA7SLr7nc3bm_t_ARtZq5RSXt0SWfufxUePCAqBDEFvQDmrsx33zkAyMnO77a1CI7IPtzMBCpQp9s9Sgd53wgIXO6eJcXWrwjHLo7ZnxweOx-iMzZyqhrmZ8vXWjO-ZxtfWEK9KuYhVlV7yQtMezxjlek2BCzAH0Jzu_bVYxZyoWMcvRIh_-5SBW6lgqK5Lszom9WkJxszgJyNVpGCiVwnjPatiUmmDKOPomOrZ5ij92GIBSQvQzz2Cmvs2F_c9KTKhj7QzM06NvF4c59CDujaPt6qNUFXR6kyQDS64od-BZzmxydCQBeZkl1kfeQ-GszcoYV_ldkrOtZzgYcBGO911SvBYBMh3isBQwTWXBKDGEaDn3xtY1N7F2krR6GGKv6ecW9giCGUuoIjkL5WTKqdYyXgFzRX-q2txa5o5RuD4aLVdT4zVzPv32i1-ziXw2kQwk-7Quf4tVH_ppuGwT7fywF3iMsuob_89TQtTNEgukEik9H2Ve3C8v7f-QDxe-lzchDuuwB5GoB4MEdhp8U07TKE58_53dQI2Ypn2XIJloTRX5EO_cxIo0x-gGUfa8LIpzoXAXlc2WOnRF3c3Uq_j-IDdekbdUUqJ5TqBWBI-90mTqRUH3qEbrF6fwC_8x1Dj1u3YvoyUaUfmsJm2N-gbpaq5052jCq_jNMH2u_lntrGVKvj35TPcyiBIJ6qH8NbYCi7l-wWofKWkn0AuIw89yKQYsfodpjPSwZJdKGwvbi2oO8ZmLoE7P6JeciWfMKx0vsEud1Rpb2D4wf2os_4wGAZdBGsCOumPEnE9ZvzEZxjxCYi9ZRCH4hEYfMLpAFhoq273Yzl4ZpA2slZsdmy4h-X3DqnjjeZI7HJcqwclJ3IYm3ZsajKxTOQdNJ1AJBCqI-wyEjT_1PBOMftObkENeKcMcXqie_&opi=122715837
+                - img [ref=f12e29]
+              - link [ref=f12e31] [cursor=pointer]:
+                - /url: https://adssettings.google.com/whythisad?source=display&reasons=AWUvr32nDTmxcKfz0gYyGYx3DjYjyK57er8Q06CubTb5TVkWkEcZvMN-lm08k1NMBDiOW43q4iNjOPjt1c6E-5San1eKPnOMEJ16ntaXs9q18ATwUZsWyMxWifTwSuJCcX6w3jW0oZPIme6bk7TtqLtmC2ATi7S9FWH1mvbQtktQABjd2Pbj0HKLRtGua-EnCvcSnvKEoylnfNLgvLr17lEHJ6_iygHm-lSq8IZCPZwjTNCzuUi4qy7FgHdrkbngg_TOkY-dkCnOQOZaY29ASYEnLMOrdntsYftIkErarewE2TuFWHQo3-A9l-JkCgHhIEdk_esO5iJ-aAP2ST2LVAYK8K0XEOMSxUhiU5mviz3xb-L2GSawFNSE1xsrYQMl-31gJYJTodV7Ot9xjwuWOyTvhMe6N4LvLrwcD7irflSkUeSFimCjrKXJ_VRZko5346divZRxkvj7FTkcZ0Ebvx7gbQ4prii2yl_eVpSxYYql-UPoWltEzDRxGeszBp43EE5aazS4HdBjr56voH7ryJoAuw5bAY4nwGOsbMD1Zawyy7AC9nOhfyh1zaqu0QdaXWXFC4IjncijHFF4Guxx9UEy3iczpGRZNuTyAletrMl_lAqRl9LLYj6HF78cB52Pk4bwtFZ6FsOJydByqAo9EZtPCGq64oM0La89gc2KEghPv0nmba6htDPajGf01MqXzWBipUNl_skuYF0FnR0QjIWNC0rV5MnEYG62zCN1FT_i1o2po36JQ5GHzwpqGJtdYNIf6c94RycYckC-hzvppM5xbFJce3Ohsz8m3_6u8zoPBo0vZpg1qmHtF-a7lLoL9u5y0Vcby9Oc3x1EwVCV1QtYyoAxYyZBY4Ij62ObsyiWr8iv8JcfOSrGsP5-wyTAutxfRS_9XwBiK165jglxZMeUBNx1k5FqpeK7-wMFMRlKst7BW4ALbaOSWb5DucbmOacbaeD0RRcc8j5YHK2XMz8YogbzojsKz9O6SIR3K3e6m3EuVTRhE9aZY1CReqSx1gijN8jOH8iVQVQnlBbK2zXi-yxHkXcihJDwNqChRn2ZbNrUcV78fn7M0YkL5pYky9_vJZHT8afeTW9ohBVabg_R2CZY9RR-MI50z2nzWu2-KVl3FdK9DiYz1varKwBhZ_rNKw5CxnKFOcqyd5t65KMstUOGwYIFLCNqo0thqhlLOtSCTxYV3R2T21-HW53N_ZSPZOF48nGPpFCUi5uoO-eo5k-QWyAZV8riPkeP-v0B-g6E3q4CvBRrRLAxQCV_2r8MUwlhjY3IQhoNFVIOihtCQuFg8O__MZUxKtFrA7SLr7nc3bm_t_ARtZq5RSXt0SWfufxUePCAqBDEFvQDmrsx33zkAyMnO77a1CI7IPtzMBCpQp9s9Sgd53wgIXO6eJcXWrwjHLo7ZnxweOx-iMzZyqhrmZ8vXWjO-ZxtfWEK9KuYhVlV7yQtMezxjlek2BCzAH0Jzu_bVYxZyoWMcvRIh_-5SBW6lgqK5Lszom9WkJxszgJyNVpGCiVwnjPatiUmmDKOPomOrZ5ij92GIBSQvQzz2Cmvs2F_c9KTKhj7QzM06NvF4c59CDujaPt6qNUFXR6kyQDS64od-BZzmxydCQBeZkl1kfeQ-GszcoYV_ldkrOtZzgYcBGO911SvBYBMh3isBQwTWXBKDGEaDn3xtY1N7F2krR6GGKv6ecW9giCGUuoIjkL5WTKqdYyXgFzRX-q2txa5o5RuD4aLVdT4zVzPv32i1-ziXw2kQwk-7Quf4tVH_ppuGwT7fywF3iMsuob_89TQtTNEgukEik9H2Ve3C8v7f-QDxe-lzchDuuwB5GoB4MEdhp8U07TKE58_53dQI2Ypn2XIJloTRX5EO_cxIo0x-gGUfa8LIpzoXAXlc2WOnRF3c3Uq_j-IDdekbdUUqJ5TqBWBI-90mTqRUH3qEbrF6fwC_8x1Dj1u3YvoyUaUfmsJm2N-gbpaq5052jCq_jNMH2u_lntrGVKvj35TPcyiBIJ6qH8NbYCi7l-wWofKWkn0AuIw89yKQYsfodpjPSwZJdKGwvbi2oO8ZmLoE7P6JeciWfMKx0vsEud1Rpb2D4wf2os_4wGAZdBGsCOumPEnE9ZvzEZxjxCYi9ZRCH4hEYfMLpAFhoq273Yzl4ZpA2slZsdmy4h-X3DqnjjeZI7HJcqwclJ3IYm3ZsajKxTOQdNJ1AJBCqI-wyEjT_1PBOMftObkENeKcMcXqie_&opi=122715837
+                - img [ref=f12e33]
+            - img [ref=f12e36] [cursor=pointer]
+            - generic [ref=f12e47]:
+              - generic [ref=f12e50] [cursor=pointer]: Ad covered content
+              - generic [ref=f12e53] [cursor=pointer]: Not interested in this ad
+              - generic [ref=f12e56] [cursor=pointer]: Ad was inappropriate
+              - generic [ref=f12e59] [cursor=pointer]: Seen this ad multiple times
+        - heading "Check Box" [level=1] [ref=e147]
+        - generic [ref=e148]:
+          - generic [ref=e149]:
+            - generic [ref=e150]:
+              - button "Expand all" [ref=e151] [cursor=pointer]:
+                - img [ref=e152]
+              - button "Collapse all" [ref=e154] [cursor=pointer]:
+                - img [ref=e155]
+            - list [ref=e157]:
+              - listitem [ref=e158]:
+                - generic [ref=e159]:
+                  - button "Toggle" [ref=e160] [cursor=pointer]:
+                    - img [ref=e161]
+                  - generic [ref=e163] [cursor=pointer]:
+                    - img [ref=e165]
+                    - img [ref=e168]
+                    - text: Home
+                - list [ref=e170]:
+                  - listitem [ref=e171]:
+                    - generic [ref=e172]:
+                      - button "Toggle" [ref=e173] [cursor=pointer]:
+                        - img [ref=e174]
+                      - generic [ref=e176] [cursor=pointer]:
+                        - img [ref=e178]
+                        - img [ref=e181]
+                        - text: Desktop
+                  - listitem [ref=e183]:
+                    - generic [ref=e184]:
+                      - button "Toggle" [ref=e185] [cursor=pointer]:
+                        - img [ref=e186]
+                      - generic [ref=e188] [cursor=pointer]:
+                        - img [ref=e190]
+                        - img [ref=e193]
+                        - text: Documents
+                  - listitem [ref=e195]:
+                    - generic [ref=e196]:
+                      - button "Toggle" [ref=e197] [cursor=pointer]:
+                        - img [ref=e198]
+                      - generic [ref=e200] [cursor=pointer]:
+                        - img [ref=e202]
+                        - img [ref=e205]
+                        - text: Downloads
+          - generic [ref=e207]:
+            - generic [ref=e208]: "You have selected :"
+            - generic [ref=e209]: desktop
+            - generic [ref=e210]: notes
+            - generic [ref=e211]: commands
+      - img "Build PlayWright tests with AI" [ref=e219] [cursor=pointer]
+    - contentinfo [ref=e220]:
+      - generic [ref=e221]: © 2013-2020 TOOLSQA.COM | ALL RIGHTS RESERVED.
+```

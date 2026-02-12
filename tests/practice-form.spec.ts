@@ -11,7 +11,7 @@ test('formulaire : Pratice form', async ({ page }) => {
   await page.getByText('Male', { exact: true }).check();
   await page.locator('#userNumber').fill('0123456789');
   await page.locator('#subjectsInput').fill('Mat');
-  await page.locator('#react-select-2-option-0').click();
+  await page.getByText('Maths', { exact: true }).click();
   await page.getByText('Sports').check();
 
   await page.locator('#currentAddress').fill('Lille');
